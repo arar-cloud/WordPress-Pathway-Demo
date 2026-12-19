@@ -1,0 +1,19 @@
+/*
+Theme Name: Swayashin Demo Theme
+Theme URI: https://swayashin.com/docs/concepts/supported-platforms/
+Author: Swayashin
+Description: Minimal WordPress theme fixture for PageSpeed CWV Pathway end-to-end verification.
+Version: 1.0.0
+Text Domain: swayashin-demo
+*/
+
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  color: #111827;
+}
+.hero img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
